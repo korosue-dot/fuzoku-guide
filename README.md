@@ -17,7 +17,7 @@ Stack: **Next.js (App Router) + TypeScript**, **Supabase** (Postgres),
 ## Local development
 
 ```bash
-cd site-all
+cd fuzoku-guide
 npm install
 npm run dev        # http://localhost:3000
 npm run build      # production build check
@@ -69,7 +69,7 @@ GitHub is **not yet connected in Muse**, so create the repository
 manually (or connect GitHub first), then:
 
 ```bash
-cd site-all
+cd fuzoku-guide
 git init            # if not already a repo
 git add .
 git commit -m "Prototype: Japan venue guide (Next.js + Supabase)"
