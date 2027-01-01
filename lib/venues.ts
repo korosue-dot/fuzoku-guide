@@ -11,15 +11,22 @@ export async function getVenues(): Promise<{ venues: Venue[]; source: "supabase"
   const supabase = getSupabaseClient();
   if (!supabase) return { venues: sampleVenues, source: "sample" };
 
-  const { data, error } = await supabase
-    .from("venues")
-    .select(
-      "id, name, area, is_sample, foreigner_acceptance, english_support, id_requirements, price_range, reservation_method, payment_methods, official_url, nearest_station, hours, notes, cities(slug), categories(slug), verifications(status, last_verified_at, source)",
-    )
-    .eq("is_published", true)
-    .order("name");
+  const data: Record<string, unknown>[] = [];
+  for (let from = 0; ; from += 1000) {
+    const { data: page, error } = await supabase
+      .from("venues")
+      .select(
+        "id, name, area, is_sample, foreigner_acceptance, english_support, id_requirements, price_range, reservation_method, payment_methods, official_url, nearest_station, hours, notes, cities(slug), categories(slug), verifications(status, last_verified_at, source)",
+      )
+      .eq("is_published", true)
+      .order("name")
+      .range(from, from + 999);
+    if (error || !page) break;
+    data.push(...(page as Record<string, unknown>[]));
+    if (page.length < 1000) break;
+  }
 
-  if (error || !data || data.length === 0) {
+  if (data.length === 0) {
     return { venues: sampleVenues, source: "sample" };
   }
 
