@@ -126,3 +126,5 @@ supabase/
   official sources (status + date + source for every listing).
 - Add a correction-report form and shop-owner update requests.
 - Consider Chinese/Korean language versions after English.
+
+Live at https://guide.rxr.jp — 1,016 venues across 22 cities as of 2027-01-01.
