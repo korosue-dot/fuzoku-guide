@@ -57,6 +57,10 @@ export default function HomeContent({
             <p>{t.officialSiteDesc}</p>
           </article>
           <article className="card">
+            <span className="badge badge-portal_declared">{t.portalDeclared}</span>
+            <p>{t.portalDeclaredDesc}</p>
+          </article>
+          <article className="card">
             <span className="badge badge-unverified">{t.unverified}</span>
             <p>{t.unverifiedDesc}</p>
           </article>

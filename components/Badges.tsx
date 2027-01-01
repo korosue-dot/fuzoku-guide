@@ -8,6 +8,7 @@ export function VerificationBadge({ status }: { status: VerificationStatus }) {
   const label = {
     verified: t.verified,
     official_site: t.officialSite,
+    portal_declared: t.portalDeclared,
     unverified: t.unverified,
   }[status];
   return <span className={`badge badge-${status}`}>{label}</span>;

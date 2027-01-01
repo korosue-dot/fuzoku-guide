@@ -12,7 +12,7 @@ export async function GET() {
     "",
     `> ${SITE_DESCRIPTION}`,
     "",
-    "This site is for adults 18+. Each listing states how foreigner acceptance was checked: 'verified' (confirmed directly), 'official_site' (the venue's official website states its policy), or 'unverified' (policy not confirmed; do not assume foreign customers are accepted). Always confirm acceptance, total price and ID requirements with the venue's official source before visiting.",
+    "This site is for adults 18+. Each listing states how foreigner acceptance was checked: 'verified' (confirmed directly), 'official_site' (the venue's official website states its policy), 'portal_declared' (listed on a foreigner-facing portal as accepting foreign customers, not confirmed on official site), or 'unverified' (policy not confirmed; do not assume foreign customers are accepted). Always confirm acceptance, total price and ID requirements with the venue's official source before visiting.",
     "",
     "## Key pages",
     `- [Home / venue search](${SITE_URL}/): search venues by city, category, foreigner acceptance and English support`,

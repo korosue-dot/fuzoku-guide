@@ -92,6 +92,7 @@ export default function VenueExplorer({ venues }: { venues: Venue[] }) {
             <option value="all">{t.anyStatus}</option>
             <option value="verified">{t.verified}</option>
             <option value="official_site">{t.officialSite}</option>
+            <option value="portal_declared">{t.portalDeclared}</option>
             <option value="unverified">{t.unverified}</option>
           </select>
         </label>

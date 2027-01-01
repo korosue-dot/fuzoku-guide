@@ -1,4 +1,4 @@
-export type VerificationStatus = "verified" | "official_site" | "unverified";
+export type VerificationStatus = "verified" | "official_site" | "portal_declared" | "unverified";
 export type EnglishSupport = "full" | "basic" | "none" | "unknown";
 
 export interface City {
