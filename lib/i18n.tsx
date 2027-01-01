@@ -29,7 +29,7 @@ const en = {
   navGuide: "First-time guide",
   language: "Language",
   footer1:
-    "18+ only. Prototype — sample listings only; no real venue is listed or endorsed yet.",
+    "18+ only. Listings are based on official sources; no venue is endorsed.",
   footer2:
     "Always confirm foreigner acceptance, total price and ID requirements with the venue's official source before visiting.",
   ageEyebrow: "18+ only",
@@ -45,7 +45,7 @@ const en = {
   heroNoticeSample:
     "Prototype notice: listings below are sample data for design review (local sample data — Supabase not connected yet). No real shop is listed yet.",
   heroNoticeSupabase:
-    "Prototype notice: listings below are sample data for design review (loaded from Supabase). No real shop is listed yet.",
+    "Listings are based on official venue websites, checked on the date shown. 'Unverified' means foreigner acceptance is not confirmed — always check the official source before visiting.",
   heroSearch: "Search venues",
   heroGuide: "Read the first-time guide",
   venuesHeading: "Venues",
@@ -181,7 +181,7 @@ const ja: Dict = {
   navVenues: "店舗を探す",
   navGuide: "初めての方へ",
   language: "言語",
-  footer1: "18歳以上限定。試作版のため掲載はサンプルのみで、実店舗の掲載・推薦はまだありません。",
+  footer1: "18歳以上限定。掲載情報は公式情報をもとにしています。特定の店舗を推薦するものではありません。",
   footer2: "来店前に、外国人受け入れ・総額料金・身分証の要否を必ず店舗の公式情報で確認してください。",
   ageEyebrow: "18歳以上限定",
   ageTitle: "18歳以上ですか？",
@@ -195,7 +195,7 @@ const ja: Dict = {
   heroNoticeSample:
     "試作版のお知らせ：以下の掲載はデザイン確認用のサンプルデータです（ローカルのサンプルデータ — Supabase未接続）。実店舗はまだ掲載されていません。",
   heroNoticeSupabase:
-    "試作版のお知らせ：以下の掲載はデザイン確認用のサンプルデータです（Supabaseから読み込み）。実店舗はまだ掲載されていません。",
+    "掲載情報は各店舗の公式サイトをもとに、表示の確認日に調べたものです。「未確認」は外国人受け入れが確認できていないという意味です。来店前に必ず公式情報を確認してください。",
   heroSearch: "店舗を探す",
   heroGuide: "初めての方へガイドを読む",
   venuesHeading: "店舗を探す",
@@ -323,7 +323,7 @@ const zh: Dict = {
   navVenues: "查找店铺",
   navGuide: "新手指南",
   language: "语言",
-  footer1: "仅限18岁以上。本站为试作版，仅有示例信息，尚未刊登或推荐任何真实店铺。",
+  footer1: "仅限18岁以上。信息基于官方来源；本站不推荐任何特定店铺。",
   footer2: "前往之前，请务必通过店铺官方信息确认是否接待外国客人、总价以及身份证件要求。",
   ageEyebrow: "仅限18岁以上",
   ageTitle: "您已满18岁吗？",
@@ -337,7 +337,7 @@ const zh: Dict = {
   heroNoticeSample:
     "试作版说明：以下为设计确认用的示例数据（本地示例数据 — 尚未连接Supabase）。尚未刊登任何真实店铺。",
   heroNoticeSupabase:
-    "试作版说明：以下为设计确认用的示例数据（从Supabase加载）。尚未刊登任何真实店铺。",
+    "信息基于各店铺官方网站，并于所示日期确认。“未确认”表示尚未确认是否接待外国客人——前往之前请务必查看官方信息。",
   heroSearch: "查找店铺",
   heroGuide: "阅读新手指南",
   venuesHeading: "查找店铺",
@@ -463,7 +463,7 @@ const hi: Dict = {
   navGuide: "पहली बार के लिए गाइड",
   language: "भाषा",
   footer1:
-    "केवल 18+। यह प्रोटोटाइप है — केवल नमूना सूची है; कोई असली स्थल अभी सूचीबद्ध या अनुशंसित नहीं है।",
+    "केवल 18+। जानकारी आधिकारिक स्रोतों पर आधारित है; किसी स्थल की सिफ़ारिश नहीं की जाती।",
   footer2:
     "जाने से पहले विदेशी ग्राहकों की स्वीकृति, कुल कीमत और पहचान-पत्र की शर्तें स्थल के आधिकारिक स्रोत से ज़रूर पुष्टि करें।",
   ageEyebrow: "केवल 18+",
@@ -479,7 +479,7 @@ const hi: Dict = {
   heroNoticeSample:
     "प्रोटोटाइप सूचना: नीचे की सूची डिज़ाइन समीक्षा के लिए नमूना डेटा है (स्थानीय नमूना डेटा — Supabase अभी जुड़ा नहीं है)। कोई असली दुकान अभी सूचीबद्ध नहीं है।",
   heroNoticeSupabase:
-    "प्रोटोटाइप सूचना: नीचे की सूची डिज़ाइन समीक्षा के लिए नमूना डेटा है (Supabase से लोड)। कोई असली दुकान अभी सूचीबद्ध नहीं है।",
+    "जानकारी स्थलों की आधिकारिक वेबसाइटों पर आधारित है, दिखाई गई तारीख को जाँची गई। 'असत्यापित' का मतलब है कि विदेशी स्वीकृति की पुष्टि नहीं हुई है — जाने से पहले आधिकारिक स्रोत ज़रूर देखें।",
   heroSearch: "स्थल खोजें",
   heroGuide: "पहली बार की गाइड पढ़ें",
   venuesHeading: "स्थल",
@@ -613,7 +613,7 @@ const vi: Dict = {
   navGuide: "Hướng dẫn lần đầu",
   language: "Ngôn ngữ",
   footer1:
-    "Chỉ dành cho người 18+. Bản thử nghiệm — chỉ có thông tin mẫu; chưa đăng hay giới thiệu địa điểm thật nào.",
+    "Chỉ dành cho người 18+. Thông tin dựa trên nguồn chính thức; không giới thiệu địa điểm cụ thể nào.",
   footer2:
     "Trước khi đến, hãy luôn xác nhận việc tiếp nhận khách nước ngoài, tổng giá và yêu cầu giấy tờ tùy thân qua nguồn chính thức của địa điểm.",
   ageEyebrow: "Chỉ dành cho người 18+",
@@ -629,7 +629,7 @@ const vi: Dict = {
   heroNoticeSample:
     "Lưu ý bản thử nghiệm: danh sách dưới đây là dữ liệu mẫu để xem thiết kế (dữ liệu mẫu cục bộ — chưa kết nối Supabase). Chưa đăng cửa hàng thật nào.",
   heroNoticeSupabase:
-    "Lưu ý bản thử nghiệm: danh sách dưới đây là dữ liệu mẫu để xem thiết kế (tải từ Supabase). Chưa đăng cửa hàng thật nào.",
+    "Thông tin dựa trên trang web chính thức của từng địa điểm, kiểm tra vào ngày hiển thị. 'Chưa xác minh' nghĩa là chưa xác nhận việc tiếp nhận khách nước ngoài — hãy luôn kiểm tra nguồn chính thức trước khi đến.",
   heroSearch: "Tìm địa điểm",
   heroGuide: "Đọc hướng dẫn lần đầu",
   venuesHeading: "Địa điểm",
