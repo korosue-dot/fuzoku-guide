@@ -4,6 +4,9 @@ import AgeGate from "@/components/AgeGate";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  // Prototype with sample data only: keep out of search indexes until real,
+  // verified listings are published. Remove this when launching for real.
+  robots: { index: false, follow: false },
   title: "Japan Adult Venue Guide for Foreigners (Prototype)",
   description:
     "English-first guide to adult entertainment venues in Japan: which venues accept foreign customers, English support, ID requirements and prices — with verification dates and sources.",
