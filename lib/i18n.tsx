@@ -28,6 +28,7 @@ const en = {
   navCategories: "Categories",
   navVenues: "Venues",
   navGuide: "First-time guide",
+  navReport: "Report / correction",
   language: "Language",
   footer1:
     "18+ only. Listings are based on official sources; no venue is endorsed.",
@@ -181,6 +182,7 @@ const ja: Dict = {
   navCategories: "業種",
   navVenues: "店舗を探す",
   navGuide: "初めての方へ",
+  navReport: "修正・報告",
   language: "言語",
   footer1: "18歳以上限定。掲載情報は公式情報をもとにしています。特定の店舗を推薦するものではありません。",
   footer2: "来店前に、外国人受け入れ・総額料金・身分証の要否を必ず店舗の公式情報で確認してください。",
@@ -323,6 +325,7 @@ const zh: Dict = {
   navCategories: "业种",
   navVenues: "查找店铺",
   navGuide: "新手指南",
+  navReport: "报告/更正",
   language: "语言",
   footer1: "仅限18岁以上。信息基于官方来源；本站不推荐任何特定店铺。",
   footer2: "前往之前，请务必通过店铺官方信息确认是否接待外国客人、总价以及身份证件要求。",
@@ -462,6 +465,7 @@ const zhTW: Dict = {
   navCategories: "業種",
   navVenues: "查找店鋪",
   navGuide: "新手指南",
+  navReport: "報告/更正",
   language: "語言",
   footer1: "僅限18歲以上。信息基於官方來源；本站不推薦任何特定店鋪。",
   footer2: "前往之前，請務必通過店鋪官方信息確認是否接待外國客人、總價以及身份證件要求。",
@@ -601,6 +605,7 @@ const hi: Dict = {
   navCategories: "श्रेणियाँ",
   navVenues: "स्थल खोजें",
   navGuide: "पहली बार के लिए गाइड",
+  navReport: "रिपोर्ट / सुधार",
   language: "भाषा",
   footer1:
     "केवल 18+। जानकारी आधिकारिक स्रोतों पर आधारित है; किसी स्थल की सिफ़ारिश नहीं की जाती।",
@@ -751,6 +756,7 @@ const vi: Dict = {
   navCategories: "Loại hình",
   navVenues: "Tìm địa điểm",
   navGuide: "Hướng dẫn lần đầu",
+  navReport: "Báo cáo / sửa",
   language: "Ngôn ngữ",
   footer1:
     "Chỉ dành cho người 18+. Thông tin dựa trên nguồn chính thức; không giới thiệu địa điểm cụ thể nào.",

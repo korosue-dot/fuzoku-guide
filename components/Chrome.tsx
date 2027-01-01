@@ -35,6 +35,7 @@ export function SiteHeader() {
         <Link href="/#categories">{t.navCategories}</Link>
         <Link href="/#venues">{t.navVenues}</Link>
         <Link href="/guide">{t.navGuide}</Link>
+        <Link href="/report">{t.navReport}</Link>
         <LanguageSwitcher />
       </nav>
     </header>
