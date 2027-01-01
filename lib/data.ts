@@ -11,6 +11,18 @@ export const cities: City[] = [
   { slug: "hiroshima", nameEn: "Hiroshima", nameJa: "広島", region: "Chugoku" },
   { slug: "sendai", nameEn: "Sendai", nameJa: "仙台", region: "Tohoku" },
   { slug: "okayama", nameEn: "Okayama", nameJa: "岡山", region: "Chugoku" },
+  { slug: "yokohama", nameEn: "Yokohama", nameJa: "横浜", region: "Kanto" },
+  { slug: "kawasaki", nameEn: "Kawasaki", nameJa: "川崎", region: "Kanto" },
+  { slug: "chiba", nameEn: "Chiba", nameJa: "千葉", region: "Kanto" },
+  { slug: "saitama", nameEn: "Saitama", nameJa: "さいたま", region: "Kanto" },
+  { slug: "shizuoka", nameEn: "Shizuoka", nameJa: "静岡", region: "Chubu" },
+  { slug: "niigata", nameEn: "Niigata", nameJa: "新潟", region: "Chubu" },
+  { slug: "kanazawa", nameEn: "Kanazawa", nameJa: "金沢", region: "Chubu" },
+  { slug: "takamatsu", nameEn: "Takamatsu", nameJa: "高松", region: "Shikoku" },
+  { slug: "matsuyama", nameEn: "Matsuyama", nameJa: "松山", region: "Shikoku" },
+  { slug: "kumamoto", nameEn: "Kumamoto", nameJa: "熊本", region: "Kyushu" },
+  { slug: "kagoshima", nameEn: "Kagoshima", nameJa: "鹿児島", region: "Kyushu" },
+  { slug: "naha", nameEn: "Naha", nameJa: "那覇", region: "Okinawa" },
 ];
 
 export const categories: Category[] = [

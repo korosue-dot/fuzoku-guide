@@ -906,7 +906,18 @@ const cityNames: Record<string, Record<Lang, string>> = {
   kobe: { en: "Kobe", ja: "神戸", zh: "神户", "zh-TW": "神戶", hi: "कोबे", vi: "Kobe" },
   hiroshima: { en: "Hiroshima", ja: "広島", zh: "广岛", "zh-TW": "廣島", hi: "हिरोशिमा", vi: "Hiroshima" },
   sendai: { en: "Sendai", ja: "仙台", zh: "仙台", "zh-TW": "仙台", hi: "सेनदाई", vi: "Sendai" },
-  okayama: { en: "Okayama", ja: "岡山", zh: "冈山", "zh-TW": "岡山", hi: "ओकायामा", vi: "Okayama" },
+  okayama: { en: "Okayama", ja: "岡山", zh: "冈山", "zh-TW": "岡山", hi: "ओकायामा", vi: "Okayama" },  yokohama: { en: "Yokohama", ja: "横浜", zh: "横滨", "zh-TW": "橫濱", hi: "योकोहामा", vi: "Yokohama" },
+  kawasaki: { en: "Kawasaki", ja: "川崎", zh: "川崎", "zh-TW": "川崎", hi: "कावासाकी", vi: "Kawasaki" },
+  chiba: { en: "Chiba", ja: "千葉", zh: "千叶", "zh-TW": "千葉", hi: "चिबा", vi: "Chiba" },
+  saitama: { en: "Saitama", ja: "さいたま", zh: "埼玉", "zh-TW": "埼玉", hi: "सैतामा", vi: "Saitama" },
+  shizuoka: { en: "Shizuoka", ja: "静岡", zh: "静冈", "zh-TW": "靜岡", hi: "शिज़ुओका", vi: "Shizuoka" },
+  niigata: { en: "Niigata", ja: "新潟", zh: "新潟", "zh-TW": "新潟", hi: "नीगाता", vi: "Niigata" },
+  kanazawa: { en: "Kanazawa", ja: "金沢", zh: "金泽", "zh-TW": "金澤", hi: "कनाज़ावा", vi: "Kanazawa" },
+  takamatsu: { en: "Takamatsu", ja: "高松", zh: "高松", "zh-TW": "高松", hi: "ताकामात्सु", vi: "Takamatsu" },
+  matsuyama: { en: "Matsuyama", ja: "松山", zh: "松山", "zh-TW": "松山", hi: "मात्सुयामा", vi: "Matsuyama" },
+  kumamoto: { en: "Kumamoto", ja: "熊本", zh: "熊本", "zh-TW": "熊本", hi: "कुमामोतो", vi: "Kumamoto" },
+  kagoshima: { en: "Kagoshima", ja: "鹿児島", zh: "鹿儿岛", "zh-TW": "鹿兒島", hi: "कागोशिमा", vi: "Kagoshima" },
+  naha: { en: "Naha", ja: "那覇", zh: "那霸", "zh-TW": "那霸", hi: "नाहा", vi: "Naha" },
 };
 
 const regionNames: Record<string, Record<Lang, string>> = {
@@ -917,6 +928,8 @@ const regionNames: Record<string, Record<Lang, string>> = {
   Hokkaido: { en: "Hokkaido", ja: "北海道", zh: "北海道", "zh-TW": "北海道", hi: "होक्काइडो", vi: "Hokkaido" },
   Chugoku: { en: "Chugoku", ja: "中国", zh: "中国地区", "zh-TW": "中國地區", hi: "चूगोकू", vi: "Chugoku" },
   Tohoku: { en: "Tohoku", ja: "東北", zh: "东北", "zh-TW": "東北", hi: "तोहोकू", vi: "Tohoku" },
+  Shikoku: { en: "Shikoku", ja: "四国", zh: "四国", "zh-TW": "四國", hi: "शिकोकू", vi: "Shikoku" },
+  Okinawa: { en: "Okinawa", ja: "沖縄", zh: "冲绳", "zh-TW": "沖繩", hi: "ओकिनावा", vi: "Okinawa" },
 };
 
 const categoryNames: Record<string, Record<Lang, string>> = {
