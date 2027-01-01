@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getVenues } from "@/lib/venues";
 
-const BASE = "https://fuzoku-guide-six.vercel.app";
+const BASE = "https://guide.rxr.jp";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const { venues } = await getVenues();
