@@ -20,6 +20,7 @@ export async function getVenues(): Promise<{ venues: Venue[]; source: "supabase"
       )
       .eq("is_published", true)
       .order("name")
+      .order("last_verified_at", { foreignTable: "verifications", ascending: false })
       .range(from, from + 999);
     if (error || !page) break;
     data.push(...(page as Record<string, unknown>[]));
