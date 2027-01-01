@@ -2,11 +2,20 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { categories, categoryName, cities, cityName } from "@/lib/data";
+import { categories, cities } from "@/lib/data";
+import {
+  localizeSampleValue,
+  localizedArea,
+  localizedCategoryName,
+  localizedCityName,
+  localizedVenueName,
+  useI18n,
+} from "@/lib/i18n";
 import type { Venue } from "@/lib/types";
 import { EnglishBadge, VerificationBadge } from "./Badges";
 
 export default function VenueExplorer({ venues }: { venues: Venue[] }) {
+  const { lang, t } = useI18n();
   const [query, setQuery] = useState("");
   const [city, setCity] = useState("all");
   const [category, setCategory] = useState("all");
@@ -21,86 +30,128 @@ export default function VenueExplorer({ venues }: { venues: Venue[] }) {
         if (status !== "all" && v.verificationStatus !== status) return false;
         if (english !== "all" && v.englishSupport !== english) return false;
         if (query) {
-          const hay = `${v.name} ${v.area} ${cityName(v.citySlug)} ${categoryName(v.categorySlug)}`.toLowerCase();
+          const hay = [
+            v.name,
+            localizedVenueName(v, lang, t),
+            v.area,
+            localizedArea(v, lang, t),
+            localizedCityName(v.citySlug, lang),
+            localizedCityName(v.citySlug, "en"),
+            localizedCityName(v.citySlug, "ja"),
+            localizedCategoryName(v.categorySlug, lang),
+            localizedCategoryName(v.categorySlug, "en"),
+            localizedCategoryName(v.categorySlug, "ja"),
+          ]
+            .join(" ")
+            .toLowerCase();
           if (!hay.includes(query.toLowerCase())) return false;
         }
         return true;
       }),
-    [venues, query, city, category, status, english],
+    [venues, query, city, category, status, english, lang, t],
   );
 
   return (
-    <section aria-label="Venue search">
+    <section aria-label={t.venuesHeading}>
       <div className="filters">
         <label>
-          Search
-          <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Area, city, type…" />
+          {t.search}
+          <input
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={t.searchPlaceholder}
+          />
         </label>
         <label>
-          City 都市
+          {t.city}
           <select value={city} onChange={(e) => setCity(e.target.value)}>
-            <option value="all">All cities</option>
+            <option value="all">{t.allCities}</option>
             {cities.map((c) => (
-              <option key={c.slug} value={c.slug}>{c.nameEn}（{c.nameJa}）</option>
+              <option key={c.slug} value={c.slug}>
+                {localizedCityName(c.slug, lang)}
+                {lang !== "ja" ? `（${c.nameJa}）` : ""}
+              </option>
             ))}
           </select>
         </label>
         <label>
-          Category 業種
+          {t.category}
           <select value={category} onChange={(e) => setCategory(e.target.value)}>
-            <option value="all">All categories</option>
+            <option value="all">{t.allCategories}</option>
             {categories.map((c) => (
-              <option key={c.slug} value={c.slug}>{c.nameEn}（{c.nameJa}）</option>
+              <option key={c.slug} value={c.slug}>
+                {localizedCategoryName(c.slug, lang)}
+                {lang !== "ja" ? `（${c.nameJa}）` : ""}
+              </option>
             ))}
           </select>
         </label>
         <label>
-          Foreigner acceptance
+          {t.foreignerAcceptance}
           <select value={status} onChange={(e) => setStatus(e.target.value)}>
-            <option value="all">Any status</option>
-            <option value="verified">Verified</option>
-            <option value="official_site">Official site states</option>
-            <option value="unverified">Unverified</option>
+            <option value="all">{t.anyStatus}</option>
+            <option value="verified">{t.verified}</option>
+            <option value="official_site">{t.officialSite}</option>
+            <option value="unverified">{t.unverified}</option>
           </select>
         </label>
         <label>
-          English support
+          {t.englishSupport}
           <select value={english} onChange={(e) => setEnglish(e.target.value)}>
-            <option value="all">Any</option>
-            <option value="full">Full</option>
-            <option value="basic">Basic</option>
-            <option value="none">None</option>
-            <option value="unknown">Unknown</option>
+            <option value="all">{t.any}</option>
+            <option value="full">{t.englishLevelFull}</option>
+            <option value="basic">{t.englishLevelBasic}</option>
+            <option value="none">{t.englishLevelNone}</option>
+            <option value="unknown">{t.englishLevelUnknown}</option>
           </select>
         </label>
       </div>
 
-      <p className="muted">{filtered.length} listing(s) shown. Sample listings are marked and are not real venues.</p>
+      <p className="muted">{t.listingsShown(filtered.length)}</p>
 
       <div className="grid">
         {filtered.map((v) => (
           <article key={v.id} className="card">
             <div className="badge-row">
-              {v.isSample && <span className="badge badge-sample">Sample</span>}
+              {v.isSample && <span className="badge badge-sample">{t.sample}</span>}
               <VerificationBadge status={v.verificationStatus} />
               <EnglishBadge level={v.englishSupport} />
             </div>
-            <h3><Link href={`/venues/${v.id}`}>{v.name}</Link></h3>
-            <p className="muted">{cityName(v.citySlug)} · {v.area}</p>
-            <p>{categoryName(v.categorySlug)} · {v.priceRange}</p>
+            <h3>
+              <Link href={`/venues/${v.id}`}>{localizedVenueName(v, lang, t)}</Link>
+            </h3>
+            <p className="muted">
+              {localizedCityName(v.citySlug, lang)} · {localizedArea(v, lang, t)}
+            </p>
+            <p>
+              {localizedCategoryName(v.categorySlug, lang)} ·{" "}
+              {localizeSampleValue(v.priceRange, t)}
+            </p>
             <dl className="facts">
-              <div><dt>ID required</dt><dd>{v.idRequirements}</dd></div>
-              <div><dt>Reservation</dt><dd>{v.reservationMethod}</dd></div>
-              <div><dt>Last checked</dt><dd>{v.lastVerifiedAt ?? "Not yet checked"}</dd></div>
-              <div><dt>Source</dt><dd>{v.verificationSource ?? "—"}</dd></div>
+              <div>
+                <dt>{t.idRequired}</dt>
+                <dd>{localizeSampleValue(v.idRequirements, t)}</dd>
+              </div>
+              <div>
+                <dt>{t.reservation}</dt>
+                <dd>{localizeSampleValue(v.reservationMethod, t)}</dd>
+              </div>
+              <div>
+                <dt>{t.lastChecked}</dt>
+                <dd>{v.lastVerifiedAt ?? t.notYetChecked}</dd>
+              </div>
+              <div>
+                <dt>{t.source}</dt>
+                <dd>{v.verificationSource ?? "—"}</dd>
+              </div>
             </dl>
-            <Link className="text-link" href={`/venues/${v.id}`}>View details →</Link>
+            <Link className="text-link" href={`/venues/${v.id}`}>
+              {t.viewDetails}
+            </Link>
           </article>
         ))}
       </div>
-      {filtered.length === 0 && (
-        <p className="empty">No listings match these filters yet. Verified listings will appear here once shops are checked against official sources.</p>
-      )}
+      {filtered.length === 0 && <p className="empty">{t.noResults}</p>}
     </section>
   );
 }

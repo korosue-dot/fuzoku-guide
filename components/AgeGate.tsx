@@ -1,8 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useI18n } from "@/lib/i18n";
+import { LanguageSwitcher } from "./Chrome";
 
 export default function AgeGate() {
+  const { t } = useI18n();
   const [confirmed, setConfirmed] = useState<boolean | null>(null);
 
   useEffect(() => {
@@ -14,13 +17,12 @@ export default function AgeGate() {
   return (
     <div className="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title">
       <div className="age-card">
-        <p className="eyebrow">18+ only · 18歳以上限定</p>
-        <h2 id="age-title">Are you 18 or older?</h2>
-        <p>
-          This site contains information about adult entertainment venues in
-          Japan. You must be at least 18 years old to enter.
-        </p>
-        <p className="muted">このサイトは成人向け情報サイトです。18歳未満の方はご利用いただけません。</p>
+        <div className="age-lang">
+          <LanguageSwitcher />
+        </div>
+        <p className="eyebrow">{t.ageEyebrow}</p>
+        <h2 id="age-title">{t.ageTitle}</h2>
+        <p>{t.ageBody}</p>
         <div className="age-actions">
           <button
             className="button primary"
@@ -29,10 +31,10 @@ export default function AgeGate() {
               setConfirmed(true);
             }}
           >
-            I am 18 or older — Enter
+            {t.ageEnter}
           </button>
           <a className="button" href="https://www.google.com">
-            I am under 18 — Exit
+            {t.ageExit}
           </a>
         </div>
       </div>
