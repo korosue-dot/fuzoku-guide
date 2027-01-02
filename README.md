@@ -127,4 +127,4 @@ supabase/
 - Add a correction-report form and shop-owner update requests.
 - Consider Chinese/Korean language versions after English.
 
-Live at https://guide.rxr.jp — 1,012 venues; 312 foreigner-accepted (53 official-site confirmed, 259 portal-declared) across 22 cities as of 2027-01-01.
+Live at https://guide.rxr.jp — 1,004 venues; 343 foreigner-accepted, 34 not accepted across 22 cities as of 2027-01-01.
